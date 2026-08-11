@@ -1,0 +1,501 @@
+CustomerID,Age,Gender,AnnualIncome,SpendingScore,PurchaseFrequency,AvgOrderValue,TotalPurchaseAmount,Recency,Cluster,Segment
+1001,56,Female,99252,86,9,2372.96,29957.7,298,1,High-Value Customers
+1002,46,Female,59749,85,6,5052.24,177016.44,320,3,High-Spending Customers
+1003,32,Female,36907,27,16,2348.3,81722.33,126,0,Budget Customers
+1004,60,Female,38777,57,25,2080.15,166434.33,277,3,High-Spending Customers
+1005,25,Male,113229,31,28,6364.84,158604.04,204,2,At-Risk High-Value Customers
+1006,38,Female,71745,6,22,5469.3,126762.96,194,2,At-Risk High-Value Customers
+1007,56,Male,111865,91,22,6865.91,101423.82,169,1,High-Value Customers
+1008,36,Female,101818,40,21,9331.26,196012.41,152,2,At-Risk High-Value Customers
+1009,40,Female,43624,98,21,5556.47,33268.19,35,3,High-Spending Customers
+1010,28,Female,43321,12,2,6018.85,146405.37,184,0,Budget Customers
+1011,28,Male,30488,53,24,1351.45,42282.19,286,0,Budget Customers
+1012,41,Female,42574,71,8,7317.54,70961.31,57,3,High-Spending Customers
+1013,53,Female,25240,10,11,4299.1,65196.25,222,0,Budget Customers
+1014,57,Female,63221,45,13,9778.89,189672.02,303,2,At-Risk High-Value Customers
+1015,41,Female,30478,17,17,8320.15,193634.45,163,0,Budget Customers
+1016,20,Male,75645,26,8,5463.57,40688.01,19,0,Budget Customers
+1017,39,Female,39262,85,21,1670.62,9296.86,264,3,High-Spending Customers
+1018,19,Male,72796,92,18,8664.45,145401.57,282,2,At-Risk High-Value Customers
+1019,41,Male,24432,62,30,8097.92,86508.04,113,0,Budget Customers
+1020,61,Male,115257,46,18,2253.56,22323.85,327,2,At-Risk High-Value Customers
+1021,47,Male,84291,64,14,3305.14,138332.05,30,1,High-Value Customers
+1022,55,Male,99104,2,15,8037.37,111295.58,135,2,At-Risk High-Value Customers
+1023,19,Male,79399,54,6,2259.67,196200.78,67,1,High-Value Customers
+1024,38,Female,99714,65,11,9218.65,49344.85,65,1,High-Value Customers
+1025,50,Male,70428,51,13,4533.01,83775.69,292,2,At-Risk High-Value Customers
+1026,29,Male,107731,53,25,1326.87,110796.43,25,1,High-Value Customers
+1027,39,Male,20302,36,1,8249.61,159381.5,37,0,Budget Customers
+1028,61,Female,102558,26,28,4048.34,112023.54,1,1,High-Value Customers
+1029,42,Female,20055,29,6,5501.74,124515.53,37,0,Budget Customers
+1030,44,Male,28717,21,9,1566.89,49098.68,141,0,Budget Customers
+1031,59,Female,48699,11,8,524.55,170149.15,232,0,Budget Customers
+1032,45,Male,93686,40,11,6560.86,88582.96,136,1,High-Value Customers
+1033,33,Male,87661,11,22,5394.16,32487.13,188,0,Budget Customers
+1034,32,Female,64247,36,19,6138.62,134516.64,128,0,Budget Customers
+1035,64,Male,36748,59,24,8040.57,47137.64,201,0,Budget Customers
+1036,61,Female,24621,39,9,6642.76,24024.69,127,0,Budget Customers
+1037,20,Female,35034,99,17,2160.35,173087.45,257,3,High-Spending Customers
+1038,54,Male,25126,54,12,3927.34,94731.64,164,3,High-Spending Customers
+1039,24,Male,25122,98,25,9105.97,151110.32,35,3,High-Spending Customers
+1040,38,Female,38030,55,14,7814.47,61664.57,194,0,Budget Customers
+1041,26,Male,102838,24,15,5788.05,158459.18,191,2,At-Risk High-Value Customers
+1042,56,Male,104717,22,16,2928.63,26827.51,104,1,High-Value Customers
+1043,35,Male,75658,69,22,3369.57,74414.81,23,1,High-Value Customers
+1044,21,Female,58638,56,22,7453.6,195722.05,265,2,At-Risk High-Value Customers
+1045,42,Female,87067,33,28,8586.16,159827.99,290,2,At-Risk High-Value Customers
+1046,31,Male,108869,36,20,6878.53,101964.91,260,2,At-Risk High-Value Customers
+1047,26,Female,54674,20,1,8190.53,71256.61,358,2,At-Risk High-Value Customers
+1048,43,Female,55854,83,10,7783.23,175066.46,75,3,High-Spending Customers
+1049,19,Female,66271,99,8,1922.19,111245.31,355,3,High-Spending Customers
+1050,37,Female,93688,81,18,4527.48,152892.88,72,1,High-Value Customers
+1051,45,Female,58518,62,28,1953.35,152051.0,259,2,At-Risk High-Value Customers
+1052,64,Male,30267,98,1,2734.74,8499.41,188,3,High-Spending Customers
+1053,24,Male,110825,73,2,8757.97,29619.49,173,1,High-Value Customers
+1054,61,Male,21062,26,1,4992.47,133627.73,290,3,High-Spending Customers
+1055,25,Female,70448,66,1,5585.9,36515.86,45,1,High-Value Customers
+1056,64,Female,115462,73,9,2195.24,54821.2,61,1,High-Value Customers
+1057,52,Male,26229,73,13,3466.58,189594.4,83,3,High-Spending Customers
+1058,31,Female,76793,40,30,2687.34,114235.54,123,1,High-Value Customers
+1059,34,Male,67915,17,1,2458.77,151392.25,358,2,At-Risk High-Value Customers
+1060,53,Male,24632,1,13,6560.63,113806.24,16,0,Budget Customers
+1061,57,Male,23596,89,20,2940.4,112740.15,66,3,High-Spending Customers
+1062,21,Female,26168,61,26,6504.15,23359.62,145,0,Budget Customers
+1063,19,Female,27561,43,22,1055.32,72014.32,162,0,Budget Customers
+1064,23,Male,93794,42,7,1846.86,60074.03,234,1,High-Value Customers
+1065,59,Male,102152,25,2,3108.13,81192.03,144,1,High-Value Customers
+1066,21,Male,46734,39,6,6171.95,160677.12,358,2,At-Risk High-Value Customers
+1067,46,Male,26371,35,7,6920.49,77526.87,188,0,Budget Customers
+1068,35,Female,46069,3,26,4705.81,93080.88,322,2,At-Risk High-Value Customers
+1069,43,Female,99905,44,14,4735.01,82489.37,13,1,High-Value Customers
+1070,61,Male,32910,51,26,7382.91,23214.55,184,0,Budget Customers
+1071,51,Male,93479,94,18,650.3,91009.07,111,1,High-Value Customers
+1072,27,Female,97735,98,15,3740.36,43143.81,290,1,High-Value Customers
+1073,53,Female,101264,12,2,8277.72,41411.04,295,2,At-Risk High-Value Customers
+1074,31,Male,43275,19,10,6230.58,23337.04,215,0,Budget Customers
+1075,48,Male,92274,44,23,3703.66,74550.84,120,1,High-Value Customers
+1076,65,Male,101449,59,12,9102.49,152708.97,55,1,High-Value Customers
+1077,32,Female,80004,49,17,7839.92,58906.13,27,1,High-Value Customers
+1078,25,Female,82981,61,8,3016.51,65908.07,118,1,High-Value Customers
+1079,31,Female,104659,17,11,6630.25,130321.56,221,2,At-Risk High-Value Customers
+1080,40,Male,74553,74,29,6159.63,43188.96,231,2,At-Risk High-Value Customers
+1081,57,Male,68447,57,3,4311.29,179906.8,53,3,High-Spending Customers
+1082,38,Female,54529,55,27,3986.08,106437.15,295,2,At-Risk High-Value Customers
+1083,33,Female,95703,47,6,3763.82,92282.57,321,2,At-Risk High-Value Customers
+1084,62,Male,96090,12,9,6362.98,113774.94,233,2,At-Risk High-Value Customers
+1085,35,Female,37260,62,6,4702.89,37376.69,158,3,High-Spending Customers
+1086,64,Female,23812,80,9,8402.7,124627.26,269,3,High-Spending Customers
+1087,41,Male,48024,88,7,6861.22,75804.64,21,3,High-Spending Customers
+1088,43,Female,78656,83,9,1164.35,179951.34,53,1,High-Value Customers
+1089,42,Male,47285,8,18,6581.6,37926.57,275,0,Budget Customers
+1090,62,Male,112436,95,12,3075.9,103874.97,313,1,High-Value Customers
+1091,58,Male,21605,21,8,6131.71,121631.96,281,0,Budget Customers
+1092,46,Male,91158,81,8,6961.25,11509.8,214,1,High-Value Customers
+1093,32,Male,92303,87,18,2692.88,75920.16,31,1,High-Value Customers
+1094,62,Male,47139,80,28,4840.16,147863.87,337,2,At-Risk High-Value Customers
+1095,18,Male,97149,70,30,2308.09,164973.61,183,1,High-Value Customers
+1096,42,Female,76138,72,20,997.22,66066.59,23,1,High-Value Customers
+1097,24,Male,96125,25,30,4095.53,160725.69,32,1,High-Value Customers
+1098,26,Male,33918,82,15,3947.97,193712.4,74,3,High-Spending Customers
+1099,41,Female,105655,89,27,9957.06,172090.42,10,1,High-Value Customers
+1100,18,Female,47446,12,7,4740.35,27940.58,54,0,Budget Customers
+1101,61,Female,33046,15,11,3668.91,149247.41,52,0,Budget Customers
+1102,25,Male,44818,59,20,6014.51,67335.03,148,0,Budget Customers
+1103,41,Female,24324,26,16,1343.29,197741.12,160,0,Budget Customers
+1104,28,Male,96323,26,4,9635.82,99645.0,14,1,High-Value Customers
+1105,34,Male,29111,47,6,6532.12,28874.61,178,0,Budget Customers
+1106,25,Male,58110,32,26,7670.96,146411.18,53,0,Budget Customers
+1107,52,Male,36389,10,22,2119.54,67987.18,335,0,Budget Customers
+1108,52,Female,61427,16,26,4390.04,199430.24,22,0,Budget Customers
+1109,50,Female,99579,71,3,4515.55,196057.58,30,1,High-Value Customers
+1110,22,Male,48746,17,9,8307.16,132946.13,191,0,Budget Customers
+1111,59,Male,107886,23,28,511.75,30316.16,260,2,At-Risk High-Value Customers
+1112,56,Male,20117,26,10,3358.1,138937.89,205,0,Budget Customers
+1113,58,Female,104471,85,14,9821.75,23140.94,59,1,High-Value Customers
+1114,45,Male,33234,86,11,5011.42,10726.01,264,3,High-Spending Customers
+1115,24,Male,73441,7,18,4134.0,165476.9,12,0,Budget Customers
+1116,26,Female,20846,14,22,1638.38,45901.82,119,0,Budget Customers
+1117,25,Female,30954,79,12,9754.56,78910.29,290,3,High-Spending Customers
+1118,29,Male,99239,7,23,690.25,194824.19,338,2,At-Risk High-Value Customers
+1119,51,Female,66514,9,12,7503.21,70683.9,248,2,At-Risk High-Value Customers
+1120,50,Female,108236,48,13,7801.7,62815.51,354,2,At-Risk High-Value Customers
+1121,65,Male,117579,72,25,2814.74,184050.56,127,1,High-Value Customers
+1122,40,Female,26469,59,13,6879.81,26595.95,75,0,Budget Customers
+1123,41,Male,50105,87,19,1382.83,153118.57,361,3,High-Spending Customers
+1124,54,Female,62101,93,26,2941.95,197672.79,204,3,High-Spending Customers
+1125,52,Male,84323,82,19,7985.07,180752.72,49,1,High-Value Customers
+1126,61,Male,111922,95,23,8714.52,132075.24,79,1,High-Value Customers
+1127,57,Male,78067,94,14,6280.62,66241.86,241,3,High-Spending Customers
+1128,39,Female,69376,39,4,5314.97,54592.79,349,2,At-Risk High-Value Customers
+1129,44,Male,65587,99,13,2013.39,164754.75,154,3,High-Spending Customers
+1130,52,Female,56976,18,8,1099.54,176565.27,274,2,At-Risk High-Value Customers
+1131,18,Male,87584,59,29,1617.67,107459.81,96,1,High-Value Customers
+1132,52,Male,98477,17,23,2659.89,52646.29,214,2,At-Risk High-Value Customers
+1133,54,Female,62533,14,21,3745.91,27023.93,294,0,Budget Customers
+1134,64,Male,21828,31,23,4118.64,22000.0,209,0,Budget Customers
+1135,31,Male,21917,24,19,3790.06,145220.1,343,2,At-Risk High-Value Customers
+1136,20,Female,40618,99,12,2771.03,86923.15,88,3,High-Spending Customers
+1137,18,Male,52254,60,18,5342.38,181545.18,306,2,At-Risk High-Value Customers
+1138,22,Male,67362,45,6,8340.22,149235.9,264,2,At-Risk High-Value Customers
+1139,43,Male,40128,98,18,3157.18,42295.78,325,3,High-Spending Customers
+1140,31,Male,79383,3,19,9452.68,124686.6,320,2,At-Risk High-Value Customers
+1141,56,Female,85545,37,22,8796.7,89923.56,157,2,At-Risk High-Value Customers
+1142,44,Female,102180,43,5,2036.76,117563.7,156,1,High-Value Customers
+1143,26,Male,107958,40,24,7969.62,148923.48,139,2,At-Risk High-Value Customers
+1144,32,Female,29865,90,9,5958.58,162208.2,121,3,High-Spending Customers
+1145,32,Male,22219,55,27,5882.47,169528.78,65,0,Budget Customers
+1146,43,Female,59809,87,3,4214.91,54525.1,107,3,High-Spending Customers
+1147,59,Male,25287,39,28,5260.95,11067.54,147,0,Budget Customers
+1148,30,Male,54387,15,10,4273.2,149162.47,137,0,Budget Customers
+1149,49,Male,28512,4,19,5627.46,25737.03,162,0,Budget Customers
+1150,56,Male,21342,93,3,6465.53,66409.32,100,3,High-Spending Customers
+1151,49,Male,83076,86,29,6905.89,5744.34,338,2,At-Risk High-Value Customers
+1152,21,Male,39216,25,29,5558.57,137925.55,307,2,At-Risk High-Value Customers
+1153,47,Female,113070,13,22,7353.51,37590.74,141,2,At-Risk High-Value Customers
+1154,54,Male,99767,82,15,1842.14,132780.07,83,1,High-Value Customers
+1155,40,Female,117829,33,1,2513.83,198389.81,177,1,High-Value Customers
+1156,56,Male,46614,16,7,8277.98,19170.82,198,0,Budget Customers
+1157,62,Female,56258,42,12,3564.02,20030.21,112,0,Budget Customers
+1158,32,Female,113789,66,17,717.49,71374.12,56,1,High-Value Customers
+1159,60,Female,62078,55,30,1961.02,173945.37,179,2,At-Risk High-Value Customers
+1160,46,Male,103524,99,21,2624.34,47028.32,186,1,High-Value Customers
+1161,53,Male,116573,42,26,9594.57,75273.67,218,2,At-Risk High-Value Customers
+1162,30,Female,32219,34,29,5943.89,18358.55,316,0,Budget Customers
+1163,49,Male,20235,30,24,9360.94,153815.28,217,0,Budget Customers
+1164,24,Female,62929,13,20,5964.05,84619.74,120,0,Budget Customers
+1165,39,Male,87444,13,5,5053.87,153053.5,175,2,At-Risk High-Value Customers
+1166,45,Female,28567,18,4,3480.41,181203.53,23,0,Budget Customers
+1167,19,Female,90792,32,28,6260.52,50388.81,213,2,At-Risk High-Value Customers
+1168,59,Male,85441,96,12,1822.38,162442.23,235,3,High-Spending Customers
+1169,62,Female,104555,99,30,9033.49,16523.31,13,1,High-Value Customers
+1170,23,Male,93698,39,20,8378.66,180275.24,101,2,At-Risk High-Value Customers
+1171,45,Female,25415,46,28,3516.55,131899.87,24,0,Budget Customers
+1172,45,Female,56159,29,24,9551.58,175474.21,364,2,At-Risk High-Value Customers
+1173,61,Male,63925,62,18,8339.41,5036.74,11,0,Budget Customers
+1174,61,Male,25951,93,17,6829.92,37970.81,273,3,High-Spending Customers
+1175,37,Male,107388,62,19,1656.74,81003.08,281,1,High-Value Customers
+1176,47,Female,28007,57,9,5043.22,79003.07,94,3,High-Spending Customers
+1177,28,Male,61832,16,4,5308.02,49212.42,201,0,Budget Customers
+1178,45,Female,78596,56,26,2709.24,79414.33,21,1,High-Value Customers
+1179,42,Female,50523,10,21,1259.67,30125.5,340,0,Budget Customers
+1180,56,Male,108861,30,2,7878.87,85488.42,211,2,At-Risk High-Value Customers
+1181,50,Male,106740,25,4,1659.33,161459.09,140,1,High-Value Customers
+1182,18,Female,35524,84,2,6145.76,98418.66,293,3,High-Spending Customers
+1183,44,Female,39282,5,15,9396.27,8510.02,298,0,Budget Customers
+1184,30,Male,43930,65,2,8823.0,87181.59,101,3,High-Spending Customers
+1185,58,Male,20077,94,4,3138.65,10299.13,304,3,High-Spending Customers
+1186,20,Male,40611,49,6,8588.76,193417.47,359,2,At-Risk High-Value Customers
+1187,56,Male,36984,3,7,503.16,29853.52,28,0,Budget Customers
+1188,23,Male,34060,45,10,668.03,142999.22,41,3,High-Spending Customers
+1189,25,Female,102985,14,19,6224.26,194691.38,355,2,At-Risk High-Value Customers
+1190,44,Female,104056,30,19,3965.58,166077.62,303,2,At-Risk High-Value Customers
+1191,26,Female,63303,68,26,4171.38,141366.5,146,1,High-Value Customers
+1192,54,Female,79207,18,22,5862.19,168694.88,256,2,At-Risk High-Value Customers
+1193,50,Male,95046,62,29,2321.93,196450.75,227,2,At-Risk High-Value Customers
+1194,59,Male,49287,37,12,2511.68,126162.18,236,3,High-Spending Customers
+1195,61,Male,113709,25,3,5103.72,114041.04,361,2,At-Risk High-Value Customers
+1196,41,Female,59711,48,13,7665.41,127506.43,13,0,Budget Customers
+1197,32,Female,31954,65,18,6385.23,108871.8,210,3,High-Spending Customers
+1198,49,Male,93340,53,8,3324.87,128842.38,229,1,High-Value Customers
+1199,49,Male,92101,79,21,4588.2,92719.23,100,1,High-Value Customers
+1200,41,Female,91520,73,15,2121.32,47596.42,31,1,High-Value Customers
+1201,58,Female,107062,15,1,1208.98,28448.21,16,1,High-Value Customers
+1202,29,Male,38574,49,3,7935.61,18326.48,137,0,Budget Customers
+1203,56,Male,29184,88,26,3021.18,56346.58,329,3,High-Spending Customers
+1204,19,Female,39096,68,8,2188.78,13994.1,166,3,High-Spending Customers
+1205,20,Male,87728,12,4,7070.37,115598.3,310,2,At-Risk High-Value Customers
+1206,54,Male,54016,59,16,6371.49,60346.55,100,0,Budget Customers
+1207,34,Male,31246,37,30,6515.3,165784.29,109,0,Budget Customers
+1208,19,Female,65558,61,23,2674.5,19476.97,343,2,At-Risk High-Value Customers
+1209,19,Female,38381,43,10,2710.13,49138.54,173,0,Budget Customers
+1210,45,Female,56455,70,12,2597.62,147398.0,237,3,High-Spending Customers
+1211,40,Female,112263,39,14,2150.65,121767.62,162,1,High-Value Customers
+1212,54,Female,24018,56,14,6729.37,17575.8,216,0,Budget Customers
+1213,49,Female,31302,63,2,8556.15,176061.69,264,3,High-Spending Customers
+1214,50,Female,87506,46,23,7381.02,176066.04,263,2,At-Risk High-Value Customers
+1215,18,Male,61157,88,5,8024.89,69429.56,292,3,High-Spending Customers
+1216,36,Male,74917,11,5,4345.59,71379.14,274,2,At-Risk High-Value Customers
+1217,19,Male,112738,62,6,6713.72,197860.53,3,1,High-Value Customers
+1218,61,Male,116646,77,13,3865.24,127104.35,28,1,High-Value Customers
+1219,43,Male,103122,98,9,5492.29,108606.72,326,2,At-Risk High-Value Customers
+1220,49,Male,44519,25,30,5075.53,168439.68,149,0,Budget Customers
+1221,23,Male,116809,71,22,2180.43,60631.62,28,1,High-Value Customers
+1222,49,Female,107487,52,28,4177.25,88690.61,310,2,At-Risk High-Value Customers
+1223,21,Female,76819,4,29,9656.31,57216.45,65,0,Budget Customers
+1224,28,Male,100910,59,15,2861.51,158886.37,356,2,At-Risk High-Value Customers
+1225,34,Male,91324,72,14,1771.14,116803.12,21,1,High-Value Customers
+1226,55,Female,25408,20,24,4476.52,133470.89,252,0,Budget Customers
+1227,41,Male,79379,93,7,8008.21,54199.91,235,3,High-Spending Customers
+1228,22,Male,45053,63,25,6030.41,47943.93,227,0,Budget Customers
+1229,51,Female,29446,54,20,6969.26,100233.05,13,0,Budget Customers
+1230,23,Male,20922,74,2,2302.1,148825.32,313,3,High-Spending Customers
+1231,39,Female,118723,98,7,6380.01,107421.75,49,1,High-Value Customers
+1232,28,Male,71356,57,6,3573.25,11365.91,118,1,High-Value Customers
+1233,65,Female,30789,90,17,8425.88,174367.54,54,3,High-Spending Customers
+1234,33,Female,117720,41,27,6478.34,17613.94,138,1,High-Value Customers
+1235,50,Female,86656,3,25,2389.13,191385.77,53,1,High-Value Customers
+1236,26,Male,64028,6,25,1113.86,9902.68,44,0,Budget Customers
+1237,23,Female,84484,5,28,905.02,140417.84,303,2,At-Risk High-Value Customers
+1238,33,Male,52154,5,2,4028.38,21030.38,53,0,Budget Customers
+1239,46,Male,102870,54,3,3025.59,182581.93,74,1,High-Value Customers
+1240,20,Male,22336,47,5,6637.86,95564.48,46,0,Budget Customers
+1241,37,Male,87779,87,5,5243.67,31817.14,13,1,High-Value Customers
+1242,53,Female,39029,49,1,3027.18,71459.06,165,3,High-Spending Customers
+1243,36,Female,79201,9,8,1917.76,37140.81,102,0,Budget Customers
+1244,43,Male,52265,99,12,1708.4,38263.47,280,3,High-Spending Customers
+1245,20,Male,63872,20,24,8714.27,189881.12,258,2,At-Risk High-Value Customers
+1246,36,Female,66197,61,4,2813.04,91822.99,337,3,High-Spending Customers
+1247,37,Male,75180,35,13,6691.25,158816.44,356,2,At-Risk High-Value Customers
+1248,49,Female,43710,50,23,8201.52,129723.08,138,0,Budget Customers
+1249,24,Male,49486,82,15,6333.77,136903.14,163,3,High-Spending Customers
+1250,58,Male,91907,62,11,8665.87,30680.22,111,1,High-Value Customers
+1251,50,Female,91895,17,10,4227.74,50665.97,102,1,High-Value Customers
+1252,57,Male,84435,88,3,9584.11,158416.32,17,3,High-Spending Customers
+1253,56,Female,60631,3,22,1764.88,194299.41,268,2,At-Risk High-Value Customers
+1254,35,Male,40103,32,14,1470.42,56221.75,182,0,Budget Customers
+1255,57,Male,84772,99,16,6757.58,57955.91,24,1,High-Value Customers
+1256,18,Male,34382,13,10,9456.9,97214.94,29,0,Budget Customers
+1257,28,Female,104291,89,29,8184.39,196848.86,171,2,At-Risk High-Value Customers
+1258,45,Male,23756,73,10,1225.96,57446.99,228,3,High-Spending Customers
+1259,42,Male,40609,68,12,3153.99,84359.52,188,3,High-Spending Customers
+1260,40,Male,36478,14,30,9338.03,178838.6,346,2,At-Risk High-Value Customers
+1261,48,Male,59666,98,9,2904.06,5569.6,230,3,High-Spending Customers
+1262,47,Female,95683,11,1,7921.12,12754.36,321,2,At-Risk High-Value Customers
+1263,59,Female,119097,56,5,8338.76,122793.98,340,2,At-Risk High-Value Customers
+1264,52,Male,91315,67,20,5206.79,181939.13,119,1,High-Value Customers
+1265,24,Female,97834,92,8,4170.31,51577.05,156,1,High-Value Customers
+1266,33,Male,34153,29,11,4776.18,96580.15,272,0,Budget Customers
+1267,43,Male,96325,9,12,2656.16,92840.73,175,1,High-Value Customers
+1268,65,Male,32999,67,1,8949.21,97229.41,104,3,High-Spending Customers
+1269,19,Female,75318,25,25,4780.89,126391.34,92,0,Budget Customers
+1270,18,Female,20814,98,22,8883.36,96600.03,186,3,High-Spending Customers
+1271,65,Female,96077,76,20,1504.09,92256.29,283,1,High-Value Customers
+1272,29,Female,110474,42,28,9888.62,97486.24,181,2,At-Risk High-Value Customers
+1273,22,Female,22443,9,25,4711.09,120219.15,170,0,Budget Customers
+1274,54,Female,95993,79,11,954.39,109716.46,187,1,High-Value Customers
+1275,49,Female,95916,40,5,861.21,171556.52,175,1,High-Value Customers
+1276,26,Female,93319,25,15,7588.97,14651.89,222,2,At-Risk High-Value Customers
+1277,58,Female,37368,5,5,6760.84,167496.83,233,0,Budget Customers
+1278,52,Male,35328,11,12,8120.24,169565.3,162,0,Budget Customers
+1279,36,Female,76942,59,5,1500.99,60557.06,134,1,High-Value Customers
+1280,65,Female,111751,98,17,837.92,95256.13,224,1,High-Value Customers
+1281,33,Female,119131,88,17,5331.5,90515.01,153,1,High-Value Customers
+1282,20,Female,47306,79,24,4182.15,47609.42,33,0,Budget Customers
+1283,37,Female,105451,38,12,4888.5,82375.39,55,1,High-Value Customers
+1284,41,Female,59915,72,24,9920.09,13655.62,7,0,Budget Customers
+1285,50,Female,57219,5,28,9722.12,59175.3,244,0,Budget Customers
+1286,41,Female,100879,48,15,9452.0,164253.02,313,2,At-Risk High-Value Customers
+1287,28,Female,84644,90,15,7946.51,60489.65,126,1,High-Value Customers
+1288,25,Female,80279,18,6,3870.99,164550.3,12,1,High-Value Customers
+1289,53,Female,73028,70,12,4415.24,108661.9,16,1,High-Value Customers
+1290,55,Male,20126,37,27,5721.35,176573.22,208,0,Budget Customers
+1291,57,Male,72329,60,29,8390.08,117082.01,43,0,Budget Customers
+1292,37,Female,47632,48,20,1152.77,10785.3,135,0,Budget Customers
+1293,52,Female,85310,77,18,4530.82,136706.94,228,2,At-Risk High-Value Customers
+1294,65,Male,75176,28,14,1284.87,13746.45,111,0,Budget Customers
+1295,42,Female,106066,69,2,5389.25,92866.42,307,2,At-Risk High-Value Customers
+1296,52,Male,64327,77,9,9039.56,186238.21,160,3,High-Spending Customers
+1297,42,Male,88904,81,5,7933.61,37214.77,331,2,At-Risk High-Value Customers
+1298,46,Male,23797,40,20,2664.5,81025.11,264,0,Budget Customers
+1299,35,Male,67882,45,26,9771.91,147322.76,225,2,At-Risk High-Value Customers
+1300,63,Male,33718,96,29,6839.83,177040.42,217,3,High-Spending Customers
+1301,35,Female,54560,62,1,599.06,135833.89,45,3,High-Spending Customers
+1302,19,Male,96589,93,23,2926.43,55343.78,214,1,High-Value Customers
+1303,52,Female,42116,58,3,2976.78,136548.53,59,3,High-Spending Customers
+1304,33,Female,56244,67,6,1157.92,62861.89,132,3,High-Spending Customers
+1305,58,Male,21645,56,5,9618.35,145093.7,104,3,High-Spending Customers
+1306,53,Male,67523,40,21,5043.43,191036.46,195,2,At-Risk High-Value Customers
+1307,50,Female,39256,98,27,9010.24,145671.72,157,3,High-Spending Customers
+1308,21,Male,73173,40,5,3561.05,173261.7,98,1,High-Value Customers
+1309,50,Male,57430,91,1,1689.72,5410.25,226,3,High-Spending Customers
+1310,31,Female,59282,77,17,5006.19,144926.56,205,3,High-Spending Customers
+1311,38,Female,83374,33,19,1582.59,166769.57,79,1,High-Value Customers
+1312,65,Male,88244,6,14,5117.15,12908.95,124,0,Budget Customers
+1313,37,Female,31694,88,12,9242.82,174961.56,218,3,High-Spending Customers
+1314,25,Male,76264,19,10,5447.3,55055.37,4,0,Budget Customers
+1315,24,Male,95060,80,20,6356.75,134731.96,90,1,High-Value Customers
+1316,20,Male,117416,40,21,1988.07,161069.2,104,1,High-Value Customers
+1317,34,Female,77545,92,18,915.49,134219.58,119,1,High-Value Customers
+1318,50,Female,59224,97,24,1552.68,22995.53,133,3,High-Spending Customers
+1319,65,Female,117945,59,27,6186.05,121282.7,312,2,At-Risk High-Value Customers
+1320,29,Female,33224,59,11,1402.61,112168.81,96,3,High-Spending Customers
+1321,39,Female,60738,48,30,4071.93,180562.65,331,2,At-Risk High-Value Customers
+1322,39,Male,45150,41,2,5725.87,83826.75,143,0,Budget Customers
+1323,63,Male,83731,13,25,4192.2,67610.81,288,2,At-Risk High-Value Customers
+1324,47,Male,69688,45,18,2055.0,151220.9,28,1,High-Value Customers
+1325,55,Male,119929,89,29,3101.02,85471.69,278,1,High-Value Customers
+1326,55,Female,93509,53,25,9319.02,130988.75,233,2,At-Risk High-Value Customers
+1327,62,Male,28577,42,7,6921.83,131057.77,17,0,Budget Customers
+1328,25,Female,28070,100,24,5212.45,178167.62,59,3,High-Spending Customers
+1329,44,Male,28666,63,15,620.79,121745.02,90,3,High-Spending Customers
+1330,44,Female,77761,27,11,9927.95,102919.95,199,2,At-Risk High-Value Customers
+1331,51,Female,56368,38,18,6878.82,32079.91,362,2,At-Risk High-Value Customers
+1332,38,Male,26783,60,23,3510.76,27568.83,26,0,Budget Customers
+1333,47,Male,61914,7,12,8853.05,35092.71,25,0,Budget Customers
+1334,50,Male,90507,5,6,2955.1,38510.45,301,2,At-Risk High-Value Customers
+1335,45,Male,99026,45,20,5668.16,129386.03,339,2,At-Risk High-Value Customers
+1336,64,Female,87526,58,23,6542.67,149491.34,267,2,At-Risk High-Value Customers
+1337,50,Male,90835,31,30,2600.1,108348.35,181,2,At-Risk High-Value Customers
+1338,22,Male,65765,23,13,9794.77,166658.46,360,2,At-Risk High-Value Customers
+1339,65,Female,39956,42,20,7607.82,198296.33,68,0,Budget Customers
+1340,36,Male,107895,10,16,5799.23,164902.46,351,2,At-Risk High-Value Customers
+1341,21,Male,66240,32,18,2215.65,140502.06,321,2,At-Risk High-Value Customers
+1342,52,Male,57148,53,10,1011.65,108836.08,49,1,High-Value Customers
+1343,34,Male,114270,30,28,3540.57,92526.35,175,1,High-Value Customers
+1344,61,Male,24757,39,23,7655.28,21456.51,52,0,Budget Customers
+1345,45,Female,39097,31,8,3058.65,82876.91,102,0,Budget Customers
+1346,47,Male,30395,82,18,5625.78,182476.25,216,3,High-Spending Customers
+1347,46,Male,36241,100,21,7415.5,162564.41,188,3,High-Spending Customers
+1348,63,Male,47696,2,1,1525.47,47130.02,57,0,Budget Customers
+1349,23,Male,90480,78,23,7010.33,95988.52,47,1,High-Value Customers
+1350,52,Male,66163,77,8,1372.77,164261.02,159,3,High-Spending Customers
+1351,58,Female,39816,93,29,9668.73,18139.99,174,3,High-Spending Customers
+1352,54,Male,69840,12,6,5139.74,80541.55,242,2,At-Risk High-Value Customers
+1353,41,Female,72853,39,5,1931.42,171109.04,282,2,At-Risk High-Value Customers
+1354,46,Female,44917,66,15,3752.64,83760.08,241,3,High-Spending Customers
+1355,63,Male,116731,96,22,4427.46,20134.86,5,1,High-Value Customers
+1356,48,Male,41566,13,15,7702.76,110794.2,84,0,Budget Customers
+1357,52,Male,95452,46,2,7562.53,173039.79,308,2,At-Risk High-Value Customers
+1358,50,Male,82823,27,1,6313.43,120105.68,361,2,At-Risk High-Value Customers
+1359,38,Female,40806,17,23,1506.34,49124.43,248,0,Budget Customers
+1360,49,Male,95520,95,23,1939.91,79926.73,54,1,High-Value Customers
+1361,40,Male,21759,98,26,1390.69,92774.06,161,3,High-Spending Customers
+1362,50,Male,61949,60,11,5983.14,117956.94,226,3,High-Spending Customers
+1363,20,Male,112374,64,10,8832.82,153073.45,15,1,High-Value Customers
+1364,35,Male,22482,88,30,4621.1,24280.36,224,3,High-Spending Customers
+1365,42,Male,44442,35,18,2028.06,178482.15,61,0,Budget Customers
+1366,59,Female,53719,70,18,5801.4,7400.39,122,0,Budget Customers
+1367,48,Female,78066,83,17,8211.65,77160.21,277,2,At-Risk High-Value Customers
+1368,20,Male,113501,30,26,7546.26,10346.96,46,1,High-Value Customers
+1369,57,Male,22079,71,8,8873.78,81629.97,294,3,High-Spending Customers
+1370,63,Male,22717,74,15,3140.07,107533.46,62,3,High-Spending Customers
+1371,41,Female,79676,96,8,2342.56,104777.87,86,1,High-Value Customers
+1372,49,Male,47952,98,17,8858.26,37297.53,210,3,High-Spending Customers
+1373,64,Female,106444,63,12,6746.82,130919.4,78,1,High-Value Customers
+1374,39,Male,62460,28,27,3453.82,13731.8,202,0,Budget Customers
+1375,40,Male,110397,60,8,7552.31,153571.83,302,2,At-Risk High-Value Customers
+1376,19,Male,92847,79,25,8243.62,189595.66,223,2,At-Risk High-Value Customers
+1377,44,Male,113607,94,14,6342.29,71254.92,222,1,High-Value Customers
+1378,59,Female,109106,37,4,7034.9,105861.68,3,1,High-Value Customers
+1379,19,Female,38449,93,1,4064.97,78887.5,6,3,High-Spending Customers
+1380,43,Male,53536,22,1,5617.61,6308.53,93,0,Budget Customers
+1381,34,Male,84077,68,19,5479.51,80245.53,8,1,High-Value Customers
+1382,57,Female,58258,20,16,8556.45,159385.45,235,2,At-Risk High-Value Customers
+1383,50,Female,68302,96,14,8479.66,121217.82,108,3,High-Spending Customers
+1384,26,Female,48865,100,21,8410.46,24745.68,161,3,High-Spending Customers
+1385,60,Female,26645,68,16,604.8,170192.2,209,3,High-Spending Customers
+1386,65,Male,58000,91,5,7620.68,108561.64,240,3,High-Spending Customers
+1387,56,Female,46737,64,9,7707.43,169136.06,331,2,At-Risk High-Value Customers
+1388,46,Male,31485,17,26,6944.6,118143.2,333,2,At-Risk High-Value Customers
+1389,59,Female,58565,12,30,7684.51,114139.25,50,0,Budget Customers
+1390,43,Female,45522,22,28,8498.72,25525.54,11,0,Budget Customers
+1391,52,Female,85155,17,2,4968.03,37635.15,351,2,At-Risk High-Value Customers
+1392,42,Female,75168,10,18,5269.48,194544.93,156,2,At-Risk High-Value Customers
+1393,41,Female,72487,65,6,1684.78,49554.92,70,1,High-Value Customers
+1394,30,Male,32342,22,9,4161.07,195603.16,169,0,Budget Customers
+1395,24,Male,60806,90,1,6611.97,108722.98,272,3,High-Spending Customers
+1396,53,Female,68770,82,9,7913.8,31478.86,68,3,High-Spending Customers
+1397,62,Female,98623,50,25,2563.49,24363.93,355,2,At-Risk High-Value Customers
+1398,37,Male,119785,14,16,1809.32,45728.49,252,2,At-Risk High-Value Customers
+1399,18,Female,95629,64,13,6798.9,185499.28,48,1,High-Value Customers
+1400,25,Female,72603,47,9,517.86,85759.29,184,1,High-Value Customers
+1401,63,Male,101974,29,21,2194.54,82109.68,320,2,At-Risk High-Value Customers
+1402,33,Female,46399,76,13,776.18,66075.22,187,3,High-Spending Customers
+1403,31,Female,105382,36,9,2085.41,33677.06,90,1,High-Value Customers
+1404,29,Male,101244,99,11,2222.53,100130.98,332,1,High-Value Customers
+1405,40,Male,96534,52,4,4182.9,30359.32,139,1,High-Value Customers
+1406,32,Male,75106,76,2,4322.11,167918.65,357,2,At-Risk High-Value Customers
+1407,45,Female,50678,7,29,8805.49,77227.41,89,0,Budget Customers
+1408,51,Male,96218,29,6,5346.04,78086.7,274,2,At-Risk High-Value Customers
+1409,19,Male,83230,11,14,7372.35,97431.25,19,0,Budget Customers
+1410,49,Male,94055,33,4,1489.3,91604.9,311,2,At-Risk High-Value Customers
+1411,40,Male,76373,6,6,2641.67,198997.3,358,2,At-Risk High-Value Customers
+1412,39,Male,51480,79,19,7177.96,111349.32,154,3,High-Spending Customers
+1413,42,Male,105230,32,6,1001.64,22199.33,260,1,High-Value Customers
+1414,39,Female,88836,51,2,5122.68,123341.08,108,1,High-Value Customers
+1415,39,Female,92258,75,18,6194.01,34558.94,285,2,At-Risk High-Value Customers
+1416,59,Male,59986,58,13,6220.38,11032.84,59,0,Budget Customers
+1417,23,Male,44160,87,9,717.86,194294.72,125,3,High-Spending Customers
+1418,32,Male,105595,26,23,3560.03,155840.08,354,2,At-Risk High-Value Customers
+1419,60,Female,99111,98,19,6546.66,196121.25,273,2,At-Risk High-Value Customers
+1420,54,Female,84929,46,13,1915.5,98186.3,107,1,High-Value Customers
+1421,50,Female,93506,98,11,7106.45,108790.22,299,2,At-Risk High-Value Customers
+1422,25,Female,54911,29,1,7586.29,37825.71,245,0,Budget Customers
+1423,61,Female,107127,4,24,9828.71,53146.95,336,2,At-Risk High-Value Customers
+1424,61,Female,51821,81,30,2493.5,168517.1,247,3,High-Spending Customers
+1425,22,Female,95039,99,22,8338.74,74456.2,8,1,High-Value Customers
+1426,56,Female,80535,13,7,5442.82,166228.92,141,2,At-Risk High-Value Customers
+1427,21,Female,104458,39,25,4047.89,143257.68,362,2,At-Risk High-Value Customers
+1428,23,Male,32175,15,21,1662.58,39548.33,8,0,Budget Customers
+1429,62,Male,74771,29,15,7487.3,103952.04,352,2,At-Risk High-Value Customers
+1430,49,Male,106925,29,1,2740.65,137090.53,94,1,High-Value Customers
+1431,47,Male,86358,75,12,4028.51,50832.26,321,2,At-Risk High-Value Customers
+1432,64,Female,37327,32,26,1094.15,166984.26,39,0,Budget Customers
+1433,52,Female,67057,2,7,8112.99,111241.39,81,0,Budget Customers
+1434,57,Male,26150,47,15,7782.59,37222.2,187,0,Budget Customers
+1435,33,Female,24425,78,21,7469.35,118681.96,84,3,High-Spending Customers
+1436,30,Male,36032,84,19,3344.71,199944.19,88,3,High-Spending Customers
+1437,59,Female,22198,22,28,2148.06,34351.69,242,0,Budget Customers
+1438,47,Male,80500,75,29,6556.76,164267.6,342,2,At-Risk High-Value Customers
+1439,36,Female,73394,27,25,5213.58,45425.26,93,0,Budget Customers
+1440,34,Female,40079,67,1,2193.4,157565.72,86,3,High-Spending Customers
+1441,36,Male,56220,81,17,7016.16,148242.7,44,3,High-Spending Customers
+1442,45,Female,61874,56,17,9915.7,63595.43,137,0,Budget Customers
+1443,43,Male,33859,92,3,7598.59,68535.51,74,3,High-Spending Customers
+1444,54,Male,70460,93,12,7529.87,159541.67,36,3,High-Spending Customers
+1445,43,Male,51419,21,6,9527.97,94981.87,101,0,Budget Customers
+1446,40,Male,28705,47,26,2427.9,147509.52,156,0,Budget Customers
+1447,26,Female,62880,80,11,5872.72,33856.91,255,3,High-Spending Customers
+1448,29,Female,43236,59,3,9806.64,171248.77,171,3,High-Spending Customers
+1449,18,Female,107955,84,8,2070.29,143622.52,216,1,High-Value Customers
+1450,18,Male,105514,6,14,7152.39,181853.85,170,2,At-Risk High-Value Customers
+1451,64,Female,35358,19,14,6065.2,30812.61,252,0,Budget Customers
+1452,51,Male,119713,57,10,6071.55,120637.83,360,2,At-Risk High-Value Customers
+1453,49,Female,114914,69,2,7127.87,121828.51,322,2,At-Risk High-Value Customers
+1454,65,Female,96918,3,14,9331.36,73924.84,55,0,Budget Customers
+1455,42,Female,34596,1,9,7934.53,94400.95,91,0,Budget Customers
+1456,57,Male,53572,58,3,1033.29,12406.4,278,3,High-Spending Customers
+1457,62,Female,98757,38,21,8600.92,150442.71,101,2,At-Risk High-Value Customers
+1458,18,Female,21279,15,26,2642.64,112117.88,155,0,Budget Customers
+1459,33,Male,83197,34,8,4080.68,16259.51,349,2,At-Risk High-Value Customers
+1460,56,Female,82516,61,16,4886.46,137747.4,364,2,At-Risk High-Value Customers
+1461,22,Male,27083,35,2,5068.61,96022.51,141,0,Budget Customers
+1462,39,Female,37771,64,6,4634.21,11719.95,173,3,High-Spending Customers
+1463,46,Male,49975,25,28,9404.86,194073.51,10,0,Budget Customers
+1464,20,Male,65648,24,21,7207.18,190076.87,228,2,At-Risk High-Value Customers
+1465,29,Female,68285,12,29,6496.12,105015.97,265,2,At-Risk High-Value Customers
+1466,43,Male,39063,18,26,973.5,23266.12,248,0,Budget Customers
+1467,33,Male,87642,15,25,9087.18,152151.14,247,2,At-Risk High-Value Customers
+1468,54,Male,110093,80,12,9139.21,100926.56,155,1,High-Value Customers
+1469,39,Male,106143,27,5,7912.02,63977.26,34,1,High-Value Customers
+1470,46,Male,57599,72,2,566.78,100826.54,129,3,High-Spending Customers
+1471,31,Male,71920,60,16,1044.16,106876.61,160,1,High-Value Customers
+1472,45,Female,48529,46,5,2639.63,114728.78,89,3,High-Spending Customers
+1473,22,Male,55954,89,15,1747.82,91038.62,93,3,High-Spending Customers
+1474,64,Male,47856,17,12,4288.94,123122.28,327,2,At-Risk High-Value Customers
+1475,47,Female,22573,93,4,9264.92,184153.27,241,3,High-Spending Customers
+1476,63,Female,98344,53,15,4984.57,75642.28,323,2,At-Risk High-Value Customers
+1477,22,Female,55367,8,11,627.32,146514.71,117,0,Budget Customers
+1478,29,Female,119608,79,16,3186.08,179418.25,94,1,High-Value Customers
+1479,33,Female,80774,27,23,923.65,93915.96,163,1,High-Value Customers
+1480,43,Female,43752,46,6,844.73,91473.89,99,3,High-Spending Customers
+1481,43,Female,75029,50,14,3119.34,122412.81,113,1,High-Value Customers
+1482,65,Male,37685,71,18,3118.32,120324.32,359,3,High-Spending Customers
+1483,38,Male,71693,3,12,7977.7,162284.92,91,0,Budget Customers
+1484,56,Female,75961,93,27,9760.93,97914.26,346,2,At-Risk High-Value Customers
+1485,53,Male,96908,64,11,4026.47,199243.98,206,1,High-Value Customers
+1486,50,Male,94532,44,13,4574.43,16596.96,17,1,High-Value Customers
+1487,47,Male,101994,53,21,8525.5,5617.73,274,2,At-Risk High-Value Customers
+1488,54,Female,76133,24,23,3047.32,129838.67,173,2,At-Risk High-Value Customers
+1489,40,Female,117425,60,11,1985.63,63194.81,116,1,High-Value Customers
+1490,27,Male,81268,3,23,8604.35,51874.57,349,2,At-Risk High-Value Customers
+1491,22,Female,112201,20,16,941.76,65820.32,181,1,High-Value Customers
+1492,53,Male,58243,46,15,6387.14,54929.28,91,0,Budget Customers
+1493,51,Male,77384,15,21,5838.93,11004.06,82,0,Budget Customers
+1494,48,Male,51653,25,28,3786.24,194448.94,324,2,At-Risk High-Value Customers
+1495,27,Male,46657,94,15,3494.3,48045.37,114,3,High-Spending Customers
+1496,36,Female,59952,78,25,7832.65,148135.8,257,2,At-Risk High-Value Customers
+1497,49,Female,42180,71,4,1321.03,153706.3,58,3,High-Spending Customers
+1498,18,Female,117432,17,11,2749.45,186205.19,154,1,High-Value Customers
+1499,22,Male,98411,84,19,7458.26,10957.14,365,2,At-Risk High-Value Customers
+1500,62,Female,21622,100,15,5709.05,175049.43,116,3,High-Spending Customers

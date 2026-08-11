@@ -1,0 +1,5 @@
+Segment,CustomerCount,AverageIncome,AverageSpendingScore,AveragePurchaseFrequency,AverageOrderValue,AverageTotalPurchase,AverageRecency
+At-Risk High-Value Customers,136,83888.97,38.69,17.11,6004.8,120702.57,282.25
+Budget Customers,129,44092.33,28.65,16.53,5464.41,80900.81,130.53
+High-Spending Customers,112,43324.08,79.63,11.8,4792.08,107155.42,172.24
+High-Value Customers,123,96680.2,61.59,14.33,3991.15,99960.72,106.0
